@@ -21,3 +21,7 @@ Tabulator is packed with useful  features including:
 - Many theming options
 - Custom click and context Events
 - Callbacks at every stage of data processing and rendering
+
+
+###Examples
+A selection of demo tables can be found in the ***examples.html*** file.
