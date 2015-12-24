@@ -1,5 +1,3 @@
-Events
-================================
 A number of events are fired as the Tabulator is loaded and rendered:
 
 Event | Description
