@@ -7,9 +7,9 @@
 
 ####Data Manipulation
 [Sorting](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)  
-[Formatting](https://github.com/olifolkerd/tabulator/wiki/Formatting-Data) 
+[Formatting](https://github.com/olifolkerd/tabulator/wiki/Formatting-Data)  
 [Filtering](https://github.com/olifolkerd/tabulator/wiki/Filtering-Data)  
-[Adding/Deleting Rows](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data) 
+[Adding/Deleting Rows](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
 [Editable Cells](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
 ***
 
