@@ -1,5 +1,3 @@
-Callbacks
-================================
 Tabulator features a range of callbacks to allow you to handle user interaction.
 
 ###Cell Click
