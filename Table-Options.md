@@ -1,5 +1,3 @@
-Table Options
-================================
 In addition to the features mentioned above Tabulator has a range of aditional options to help customise your table.
 
 ###Initial Data Sorting
