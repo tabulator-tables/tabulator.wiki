@@ -1,5 +1,5 @@
 
-###Setup
+####Setup
 [Initial Setup](https://github.com/olifolkerd/tabulator/wiki/Setup)  
 [Define Column Headers](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)  
 [Load Data](https://github.com/olifolkerd/tabulator/wiki/Set-Table-Data)
