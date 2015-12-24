@@ -31,3 +31,18 @@ You can define a custom sorter function in the sorter option:
 ```
 ### Sort Data on load
 When data is loaded into the table it can be automatically sorted by a specified field, this field can be set in the options using the ***sortBy*** and ***sortDir*** parameters. see [Initial Data Sorting](#initial-data-sorting) for more details)
+
+
+###Icon/Button Columns
+You can create icon/button columns, by not specifying the ***field*** parameter in the column data and creating a custom formatter for the column contents. In the example below we have created a print button on the left of each row.
+
+```js
+//custom formatter definition
+var printIcon = function(value, data, cell, row, options){ //plain text value
+			return "<i class='fa fa-print'></i>"
+};
+
+//column definition in the columns array
+{formatter:printIcon, width:40, align:"center", onClick:function(e, cell, val, row){alert("Printing row data for: " + row.name)}},
+
+```
