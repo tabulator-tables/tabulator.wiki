@@ -1,5 +1,3 @@
-Filtering Data
-================================
 Tabulator allows you to filter the table data by any field in the data set.
 
 To set a filter you need to call the ***setFilter*** method, passing the field you wish to filter, the comparison type and the value to filter for.
