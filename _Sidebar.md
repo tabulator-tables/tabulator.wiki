@@ -5,13 +5,16 @@
 [Load Data](https://github.com/olifolkerd/tabulator/wiki/Set-Table-Data)
 ***
 
-[Editable cells](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
-[Adding/Deleting rows](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
-[Custom data formatting](https://github.com/olifolkerd/tabulator/wiki/Formatting-Data)  
-[Sortable Columns](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)  
-[Data filtering](https://github.com/olifolkerd/tabulator/wiki/Filtering-Data)  
-[Resizable columns](https://github.com/olifolkerd/tabulator/wiki/Table-Layout)  
-[Auto scaling to fit data/element](https://github.com/olifolkerd/tabulator/wiki/Table-Layout)  
-[Many theming options](https://github.com/olifolkerd/tabulator/wiki/Table-Options)  
-[Custom click and context Events](https://github.com/olifolkerd/tabulator/wiki/Callbacks)  
-[Callbacks at every stage of data processing and rendering](https://github.com/olifolkerd/tabulator/wiki/Callbacks)  
+####Data Manipulation
+[Sorting](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)  
+[Formatting](https://github.com/olifolkerd/tabulator/wiki/Formatting-Data) 
+[Filtering](https://github.com/olifolkerd/tabulator/wiki/Filtering-Data)  
+[Adding/Deleting Rows](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data) 
+[Editable Cells](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
+***
+
+####Table Setup
+[Layout](https://github.com/olifolkerd/tabulator/wiki/Table-Layout)  
+[Configuration Options](https://github.com/olifolkerd/tabulator/wiki/Table-Options)   
+[Callbacks](https://github.com/olifolkerd/tabulator/wiki/Callbacks)  
+[Events](https://github.com/olifolkerd/tabulator/wiki/Events)  
