@@ -2,8 +2,7 @@
 ###Setup
 [Initial Setup](https://github.com/olifolkerd/tabulator/wiki/Setup)  
 [Define Column Headers](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)  
-[Load Data](https://github.com/olifolkerd/tabulator/wiki/Set-Table-Data)   
-
+[Load Data](https://github.com/olifolkerd/tabulator/wiki/Set-Table-Data)
 ***
 
 [Editable cells](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
