@@ -1,5 +1,3 @@
-Formatting Data
-================================
 Tabulator allows you to format your data in a wide variety of ways, so your tables can display information in a more graphical and clear layout.
 
 you can set formatters on a per column basis using the ***formatter*** option in the column data.
