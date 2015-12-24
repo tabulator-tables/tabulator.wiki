@@ -1,5 +1,3 @@
-Define Column Headers
-================================
 Column headers are defined as an array of JSON objects passed into the columns option when you create your tabulator
 
 ```js
