@@ -1,5 +1,3 @@
-Table Layout
-================================
 Tabulator will arrange your data to fit as neatly as possible into the space provided. It has two different layout styles:
 
 - Fit columns to data (default)
