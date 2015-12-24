@@ -1,5 +1,3 @@
-Manipulating Data
-================================
 Tabulator allows you to manipulate the data in the table in a number of different ways
 
 ### Clear Table
