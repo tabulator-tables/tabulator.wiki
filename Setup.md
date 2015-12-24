@@ -1,5 +1,3 @@
-Setup
-================================
 Setting up tabulator could not be simpler.
 
 Include the library
