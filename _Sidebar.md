@@ -19,3 +19,4 @@
 [Configuration Options](https://github.com/olifolkerd/tabulator/wiki/Table-Options)   
 [Callbacks](https://github.com/olifolkerd/tabulator/wiki/Callbacks)  
 [Events](https://github.com/olifolkerd/tabulator/wiki/Events)  
+[CSS Classes](https://github.com/olifolkerd/tabulator/wiki/CSS-Classes)  
