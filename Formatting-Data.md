@@ -27,6 +27,20 @@ You can define a custom formatter function in the formatter option:
 }
 ```
 
+###Icon/Button Columns
+You can create icon/button columns, by not specifying the ***field*** parameter in the column data and creating a custom formatter for the column contents. In the example below we have created a print button on the left of each row.
+
+```js
+//custom formatter definition
+var printIcon = function(value, data, cell, row, options){ //plain text value
+			return "<i class='fa fa-print'></i>"
+};
+
+//column definition in the columns array
+{formatter:printIcon, width:40, align:"center", onClick:function(e, cell, val, row){alert("Printing row data for: " + row.name)}},
+
+```
+
 ###Row Formatting
 Tabulator also allows you to define a row level formatter using the ***rowFormatter*** option. this lets you alter each row of the table based on the data it contains. 
 
