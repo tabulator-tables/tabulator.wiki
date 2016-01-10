@@ -53,14 +53,6 @@ You can define a custom editor function in the editor option:
 }
 ```
 
-
-
-### Clear Table
-You can clear all data in the table using the ***clear** function:
-```js
-$("#example-table").tabulator("clear");
-```
-
 ### Retrieving Data
 You can retrieve the data stored in the table using the ***getData** function.
 ```js
@@ -83,4 +75,10 @@ You can delete any row in the table using the ***deleteRow** function;
 ```js
 $("#example-table").tabulator("deleteRow", 15);
 ```
-You can either pass the function the id of the row you wish to delete or the data object that represnts that row.
+You can either pass the function the id of the row you wish to delete or the data object that represents that row.
+
+### Clear Table
+You can clear all data in the table using the ***clear** function:
+```js
+$("#example-table").tabulator("clear");
+```
