@@ -3,7 +3,55 @@ Tabulator allows you to manipulate the data in the table in a number of differen
 ### Editable Data
 Columns of the table can be set as editable using the ***editable*** parameter in the column definition. (see [Define Column Headers](#define-column-headers) for more details).
 
-When a user clicks on an editable column the will be able to edit the text in that cell. for the moment only plain text can be edited, support for custom editors will be coming in a future version.
+When a user clicks on an editable column the will be able to edit the value for that cell.
+
+By default Tabulator will use an editor that matches the current formatter for that cell. if you wish to specify a specific editor, you can set them per column basis using the ***editor*** option in the column definition.
+
+```js
+{title:"Name", field:"rating", editor:"star"}
+```
+
+ Tabulator comes with a number of preconfigured editors including:
+- **input** - editor for plain text
+- **tick** - editor for tick and tickCross columns.
+- **star** - editor for star columns (can use left/right arrow keys and enter for selection as well as mouse).
+- **progress** -  editor for progress bar columns (can use left/right arrow keys and enter for selection as well as mouse)
+
+You can define a custom editor function in the editor option:
+
+```js
+{title:"Name", field:"rating", editor:function(cell, value){
+		//cell - JQuery object for current cell
+		//value - the current value for current cell
+		
+		//create and style editor
+		var editor = $("<select><option value=''></option><option value='male'>male</option><option value='female'>female</option></select>");
+		editor.css({
+			"border":"1px",
+			"background":"transparent",
+			"padding":"3px",
+			"width":"100%",
+			"box-sizing":"border-box",
+		})
+
+		//Set value of editor to the current value of the cell
+		editor.val(value);
+
+		//set focus on the select box when the editor is selected (timeout allows for editor to be added to DOM)
+		setTimeout(function(){
+			editor.focus();
+		},100)
+
+		//when the value has been set, trigger the cell to update
+		editor.on("change blur", function(e){
+			cell.trigger("editval", editor.val());
+		});
+
+		//return the editor element
+		return editor;
+	},
+}
+```
 
 
 
@@ -13,8 +61,8 @@ You can clear all data in the table using the ***clear** function:
 $("#example-table").tabulator("clear");
 ```
 
-### Retreiving Data
-You can retreive the data stored in the table using the ***getData** function.
+### Retrieving Data
+You can retrieve the data stored in the table using the ***getData** function.
 ```js
 var data = $("#example-table").tabulator("getData");
 ```
