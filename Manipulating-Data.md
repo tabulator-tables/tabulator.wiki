@@ -6,10 +6,13 @@ You can clear all data in the table using the ***clear** function:
 $("#example-table").tabulator("clear");
 ```
 
+
 ### Editable Data
 Columns of the table can be set as editable using the ***editable*** parameter in the column definition. (see [Define Column Headers](#define-column-headers) for more details).
 
 When a user clicks on an editable column the will be able to edit the text in that cell. for the moment only plain text can be edited, support for custom editors willl be comming in a future version.
+
+
 
 ### Add Row
 Additional rows can be added to the table at any point using the ***addRow*** function:
