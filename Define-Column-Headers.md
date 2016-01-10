@@ -23,4 +23,5 @@ There are a number of parameters that can be passed in with each column to deter
 - **sorter** - determines how to sort data in this column (see [Sorting Data](#sorting-data) for more details)
 - **formatter** - set how you would like the data to be formatted (see [Formatting Data](#formatting-data) for more details)
 - **onClick** - callback for when user clicks on a cell in this column (see [Callbacks](#callbacks) for more details)
-- **editable** - (boolean, default - false) determines if this data is editable by the user. (see [Manipulating Data](#manipulating-data) for more details)
+- **editable** - (boolean, default - false) determines if this data is editable by the user. will use the editor that matches the formatter by default. (see [Manipulating Data](#manipulating-data) for more details)
+- **editor** - set the editor to be used when editing the data. (see [Manipulating Data](#manipulating-data) for more details)
