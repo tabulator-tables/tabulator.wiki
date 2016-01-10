@@ -4,7 +4,7 @@ You can set formatters on a per column basis using the ***formatter*** option in
 
 You can pass an optional additional parameter with formatter, ***formatterParams*** that should contain an object with additional information for configuring the formatter.
 ```js
-{title:"Name", field:"name", formatter:"star", formatterParams:{stars:6}}
+{title:"Name", field:"rating", formatter:"star", formatterParams:{stars:6}}
 ```
 
 Tabulator comes with a number of preconfigured formatters including:
