@@ -1,7 +1,7 @@
 
 ####Setup
 [Initial Setup](https://github.com/olifolkerd/tabulator/wiki/Setup)  
-[Define Column Headers](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)  
+[Define Column Headers](https://github.com/olifolkerd/tabulator/wiki/Define-Column-Headers)  
 [Load Data](https://github.com/olifolkerd/tabulator/wiki/Set-Table-Data)
 ***
 
