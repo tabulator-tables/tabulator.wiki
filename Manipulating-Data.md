@@ -1,17 +1,24 @@
 Tabulator allows you to manipulate the data in the table in a number of different ways
 
+### Editable Data
+Columns of the table can be set as editable using the ***editable*** parameter in the column definition. (see [Define Column Headers](#define-column-headers) for more details).
+
+When a user clicks on an editable column the will be able to edit the text in that cell. for the moment only plain text can be edited, support for custom editors will be coming in a future version.
+
+
+
 ### Clear Table
 You can clear all data in the table using the ***clear** function:
 ```js
 $("#example-table").tabulator("clear");
 ```
 
-
-### Editable Data
-Columns of the table can be set as editable using the ***editable*** parameter in the column definition. (see [Define Column Headers](#define-column-headers) for more details).
-
-When a user clicks on an editable column the will be able to edit the text in that cell. for the moment only plain text can be edited, support for custom editors willl be comming in a future version.
-
+### Retreiving Data
+You can retreive the data stored in the table using the ***getData** function.
+```js
+var data = $("#example-table").tabulator("getData");
+```
+This will return an array containing the data objects for each row in the table.
 
 
 ### Add Row
@@ -29,10 +36,3 @@ You can delete any row in the table using the ***deleteRow** function;
 $("#example-table").tabulator("deleteRow", 15);
 ```
 You can either pass the function the id of the row you wish to delete or the data object that represnts that row.
-
-### Retreiving Data
-You can retreive the data stored in the table using the ***getData** function.
-```js
-var data = $("#example-table").tabulator("getData");
-```
-This will return an array containing the data objects for each row in the table.
