@@ -33,6 +33,7 @@ rowBackgroundColor|string|#fff|A valid css color(rgb,hex,etc...) for the backgro
 rowBorderColor|string|#fff|A valid css color(rgb,hex,etc...) for the table row borders
 rowTextColor|string|#333|A valid css color(rgb,hex,etc...) for the table row text
 rowHoverBackground|string|#bbb|A valid css color(rgb,hex,etc...) for the table row background when hovered over.
+editBoxColor|string|#1D68CD|A valid css color(rgb,hex,etc...) for border of a cell being edited.
 
 #####Sort Arrow Theming
 The ***sortArrows*** option contains two options
