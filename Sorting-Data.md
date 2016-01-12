@@ -35,3 +35,11 @@ You can trigger sorting using the ***sort*** function
 ```js
 $("#example-table").tabulator("sort", "age", "asc");
 ```
+If you wish to sort by multiple columns then you can pass an array of sorting objects to this function, the data will then be sorted in the order of the objects.
+
+```js
+$("#example-table").tabulator("sort", [
+   {field:"age", dir:"asc"}, //sort by this first
+   {field:"height", dir:"desc"}, //then sort by this second
+]);
+```
