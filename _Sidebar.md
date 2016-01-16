@@ -12,6 +12,7 @@
 [Filtering](https://github.com/olifolkerd/tabulator/wiki/Filtering-Data)  
 [Adding/Deleting Rows](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
 [Editable Cells](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)  
+[Movable Rows and Columns](https://github.com/olifolkerd/tabulator/wiki/Movable-Rows-and-Columns)  
 ***
 
 ####Table Setup
