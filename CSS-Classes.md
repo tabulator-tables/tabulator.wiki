@@ -10,6 +10,7 @@ tabulator-arrow | Sorting arrows
 tabulator-tableHolder | Contain table and scroll bars
 tabulator-table | Contain table rows
 tabulator-row | Row of table
+tabulator-row-handle | Handle for moving the row if ***movableRows*** is enabled
 tabulator-cell | Data cell
 tabulator-group | A group of rows (including group header)
 tabulator-group-header | Contains header for a group
