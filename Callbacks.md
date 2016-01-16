@@ -35,6 +35,18 @@ $("#example-table").tabulator({
 	},
 });
 ```
+### Row Moved
+when a row has been successfully moved, the ***rowMoved*** callback will be triggered.
+```js
+$("#example-table").tabulator({
+	rowMoved:function(id, data, row, index){
+		//id - the id of the row
+		//data - the data for the row
+		//row - the DOM element of the row
+		//index - new position of row in table
+	}
+});
+```
 
 ###Row Edit
 The row edit callback is triggered when data in an editable row is changed.
@@ -68,6 +80,17 @@ $("#example-table").tabulator({
 		//data - the data for the row
 		//row - the DOM element of the row
 	},
+});
+```
+
+###Column Moved
+When a column has been successfully moved, the ***colMoved*** callback will be triggered.
+```js
+$("#example-table").tabulator({
+	colMoved:function(field, columns){
+		//field- the filed name of the moved column
+		//columns- the updated columns config array
+	}
 });
 ```
 
