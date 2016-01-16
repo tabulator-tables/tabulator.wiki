@@ -14,6 +14,7 @@ Tabulator is packed with useful  features including:
 - [Column sorting](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)
 - [Editable cells](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)
 - [Adding/Deleting rows](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)
+- [Movable Rows and Columns](https://github.com/olifolkerd/tabulator/wiki/Movable-Rows-and-Columns)  
 - [Custom data formatting](https://github.com/olifolkerd/tabulator/wiki/Formatting-Data)
 - [Sortable Columns](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)
 - [Grouping Rows](https://github.com/olifolkerd/tabulator/wiki/Grouping-Data)
