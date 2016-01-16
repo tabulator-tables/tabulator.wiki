@@ -1,4 +1,4 @@
-In addition to the features mentioned above Tabulator has a range of aditional options to help customise your table.
+In addition to the features mentioned above Tabulator has a range of additional options to help customise your table.
 
 ###Initial Data Sorting
 When data is loaded into the table it can be automatically sorted by a specified field
@@ -8,6 +8,19 @@ Option | Data Type | Default Value | Description
 sortBy|string|"id"| the name of the field to be sorted
 sortDir|string|"DESC"| The direction of the sort (ASC or DESC).
 
+###Movable Rows and Columns
+Define if the user can move the order/position of rows and columns.
+
+Option | Data Type | Default Value | Description
+---|---|---|---
+movableCols|boolean|false| Allow users to move and reorder columns
+movableRows|boolean|false| Allow users to move and reorder rows
+movableRowHandle|string|html (see below)| html for the movable row handle
+
+#####Default movable row handle
+```html
+<div style='margin:0 10%; width:80%; height:3px; background:#666; margin-top:3px;'></div><div style='margin:0 10%; width:80%; height:3px; background:#666; margin-top:2px;'></div><div style='margin:0 10%; width:80%; height:3px; background:#666; margin-top:2px;'></div>
+```
 
 ###Added Rows
 Option | Data Type | Default Value | Description
