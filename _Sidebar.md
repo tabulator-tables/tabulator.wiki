@@ -17,7 +17,7 @@
 
 ####Table Setup
 [Layout](https://github.com/olifolkerd/tabulator/wiki/Table-Layout)  
-[Column Visibility](https://github.com/olifolkerd/tabulator/wiki/Column-Visibility)
+[Column Visibility](https://github.com/olifolkerd/tabulator/wiki/Column-Visibility)  
 [Configuration Options](https://github.com/olifolkerd/tabulator/wiki/Table-Options)   
 [Callbacks](https://github.com/olifolkerd/tabulator/wiki/Callbacks)  
 [Events](https://github.com/olifolkerd/tabulator/wiki/Events)  
