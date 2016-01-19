@@ -25,4 +25,4 @@ There are a number of parameters that can be passed in with each column to deter
 - **onClick** - callback for when user clicks on a cell in this column (see [Callbacks](https://github.com/olifolkerd/tabulator/wiki/Callbacks) for more details)
 - **editable** - *(boolean, default - false)* determines if this data is editable by the user. will use the editor that matches the formatter by default. (see [Manipulating Data](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data) for more details)
 - **editor** - set the editor to be used when editing the data. (see [Manipulating Data](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data) for more details)
-- **visible** - *(boolean, default - true)* determines if the column is visible (see [Column Visibility](https://github.com/olifolkerd/tabulator/wiki/Column-Visibility) for more details)
+- **visible** - *(boolean, default - true)* determines if the column is visible. (see [Column Visibility](https://github.com/olifolkerd/tabulator/wiki/Column-Visibility) for more details)
