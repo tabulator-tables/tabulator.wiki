@@ -26,7 +26,7 @@ Tabulator is packed with useful  features including:
 - [Callbacks at every stage of data processing and rendering](https://github.com/olifolkerd/tabulator/wiki/Callbacks)
 
 ###Setup
-For a quick guide on how to setup a tabulator instance, have a loop the [Setup Page](https://github.com/olifolkerd/tabulator/wiki/Setup).
+For a quick guide on how to setup a tabulator instance, have a look the [Setup Page](https://github.com/olifolkerd/tabulator/wiki/Setup).
 
 ###Live Demo
 A live demo of tabulator in action can be found [here](http://htmlpreview.github.io/?https://github.com/olifolkerd/tabulator/blob/master/examples.html).
