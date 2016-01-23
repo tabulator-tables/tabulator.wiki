@@ -12,6 +12,7 @@ tabulator-table | Contain table rows
 tabulator-row | Row of table
 tabulator-row-handle | Handle for moving the row if ***movableRows*** is enabled
 tabulator-cell | Data cell
+tabulator-editing | The cell currently being edited
 tabulator-group | A group of rows (including group header)
 tabulator-group-header | Contains header for a group
 tabulator-group-body | Contains all data rows for a group
