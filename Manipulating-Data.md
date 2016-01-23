@@ -53,6 +53,7 @@ You can define a custom editor function in the editor option:
 	},
 }
 ```
+Returning a value of ***false*** from this function will abort the edit and prevent the cell from being selected.
 
 ### Retrieving Data
 You can retrieve the data stored in the table using the ***getData** function.
