@@ -82,7 +82,7 @@ To get the current column definition array (including any changes made through u
 
 ### Persistent Column Layout
 
-Tabulator can store the layout of columns in a cookie so that each time a user comes back to the page, the table is laid out just as they left it. To enable this feature set the ***columnLayoutCookie*** options parameter to ***true***
+Tabulator can store the layout of columns in a cookie so that each time a user comes back to the page, the table is laid out just as they left it. To enable this feature set the ***columnLayoutCookie*** options parameter to ***true***.
 
 ```js
 $("#example-table").tabulator({
