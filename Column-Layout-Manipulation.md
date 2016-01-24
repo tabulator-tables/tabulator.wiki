@@ -57,6 +57,29 @@ You can toggle the visibility of a column at any point using the ***toggleCol***
 $("#example-table").tabulator("toggleCol","name") ////toggle the visibility of the "name" column
 ```
 
+
+### Set New Column Definitions
+To update the current column definitions for a table use the ***setColumns*** function. this function takes two parameters. the first should be the new columns definition array. The second is a boolean value that determines the type of column update you wish to use. If you set this to ***false***, the current column definition array will be completely overwritten. Set it to ***true*** and only the column layout information (width, order, visibility) will be overwritten, perfect for loading user layout preferences from an external store.
+
+```js
+	//new column definition array
+	var newColumns = [
+		{title:"Name", field:"name", sortable:true, sorter:"string", width:200, editable:true},
+		{title:"Age", field:"age", sortable:true, sorter:"number", align:"right", formatter:"progress"},
+		{title:"Height", field:"height", sortable:true, formatter:"star", align:"center", width:100},
+		{title:"Favourite Color", field:"col", sorter:"string", sortable:false},
+		{title:"Date Of Birth", field:"dob", sortable:true, sorter:"date", align:"center"},
+	],
+
+	$("#example-table").tabulator("setColumns", newColumns , false) //completely overwrite existing columns with new columns definition array
+```
+
+### Get Column Definitions
+To get the current column definition array (including any changes made through user actions, such as resizing or re-ordering columns), call the ***getColumns*** function. this will return the current columns definition array.
+```js
+	var colDefs = $("#example-table").tabulator("getColumns") //get column definition array
+```
+
 ### Persistent Column Layout
 
 Tabulator can store the layout of columns in a cookie so that each time a user comes back to the page, the table is laid out just as they left it. To enable this feature set the ***columnLayoutCookie*** options parameter to ***true***
