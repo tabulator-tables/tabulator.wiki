@@ -3,6 +3,7 @@ Sorting of data by column is enabled by default on all columns. It is possible t
 $("#example-table").tabulator({
 	sortable:false, // this option takes a boolean value (default = true)
 });
+```
 
 you can set sorting on a per column basis using the ***sortable*** option in the column data.
 ```js
