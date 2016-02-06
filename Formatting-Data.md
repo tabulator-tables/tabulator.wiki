@@ -70,3 +70,39 @@ $("#example-table").tabulator({
 	},
 });
 ```
+
+
+### ToolTips
+You can set tooltips to be displayed when the cursor hovers over cells. By default, tooltips are not displayed. 
+
+Tooltips can either be set globally using the ***tooltips*** options parameter:
+```js
+$("#example-table").tabulator({
+	tooltips:true,
+});
+```
+Or on a per column basis in the column definition array:
+```js
+//column definition in the columns array
+{formatter:printIcon, width:40, align:"center", tooltip:true},
+
+```
+
+The tooltip parameter can take three different types of value
+- **boolean** - a value of ***false*** disables the tooltip, a value of ***true*** sets the tooltip of the cell to its value
+- **string** - a string that will be displayed for all cells in the matching column/table.
+- **function** - a callback function that returns the string for the cell. see below:
+```js
+$("#example-table").tabulator({
+	tooltips:function(field, value, data){
+		//field - field name of the cell's column
+		//value - value of the cell
+		//data - data for the cell's row
+		
+		//function should return a string for the tooltip of false to hide the tooltip
+		return  field + " - " + value; //return cells "field - value";
+	},
+});
+```
+
+**NOTE** setting a tooltip value on a column will override the global setting.
