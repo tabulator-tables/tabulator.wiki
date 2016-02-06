@@ -45,7 +45,6 @@ $("#example-table").tabulator({
 	columns:[ //Define Table COlumns
 		{title:"Name", field:"name", sorter:"string", width:150},
 		{title:"Age", field:"age", sorter:"number", align:"left", formatter:"progress"},
-		{title:"Height", field:"height", formatter:"star", align:"center", sorter:"number", width:100},
 		{title:"Favourite Color", field:"col", sorter:"string", sortable:false},
 		{title:"Date Of Birth", field:"dob", sorter:"date", align:"center"},
 		{title:"Likes Cheese", field:"cheese", align:"center", formatter:"tickCross", sorter:"boolean"},
@@ -61,11 +60,11 @@ $("#example-table").tabulator({
 ```js
 //define some sample data
 var tabledata = [
-	{id:1, name:"Oli Bob", age:"12", gender:"male", height:1, col:"red", dob:"", cheese:1, lucky_no:5},
-	{id:2, name:"Mary May", age:"1", gender:"female", height:2, col:"blue", dob:"14/05/1982", cheese:true, lucky_no:10},
-	{id:3, name:"Christine Lobowski", age:"42", height:0, col:"green", dob:"22/05/1982", cheese:"true", lucky_no:12},
-	{id:4, name:"Brendon Philips", age:"125", gender:"male", height:1, col:"orange", dob:"01/08/1980", lucky_no:18},
-	{id:5, name:"Margret Marmajuke", age:"16", gender:"female", height:5, col:"yellow", dob:"31/01/1999", lucky_no:33},
+	{id:1, name:"Oli Bob", age:"12", col:"red", dob:"", cheese:1, lucky_no:5},
+	{id:2, name:"Mary May", age:"1", col:"blue", dob:"14/05/1982", cheese:true, lucky_no:10},
+	{id:3, name:"Christine Lobowski", age:"42", col:"green", dob:"22/05/1982", cheese:"true", lucky_no:12},
+	{id:4, name:"Brendon Philips", age:"125", col:"orange", dob:"01/08/1980", lucky_no:18},
+	{id:5, name:"Margret Marmajuke", age:"16", col:"yellow", dob:"31/01/1999", lucky_no:33},
 ];
 
 //load sample data into the table
