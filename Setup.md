@@ -22,7 +22,7 @@ bower install tabulator --save
 ```
 
 #### NPM Installation
-To get Tabulator via the NPM package manager, open a terminal in your project directory and run the following commmand:
+To get Tabulator via the NPM package manager, open a terminal in your project directory and run the following command:
 ```
 npm install jquery.tabulator --save
 ```
