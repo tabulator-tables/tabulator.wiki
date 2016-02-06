@@ -14,7 +14,7 @@ Turn the element into a tabulator with some simple javascript
 ```js
 $("#example-table").tabulator();
 ```
-
+===
 #### Bower Installation
 To get Tabulator via the Bower package manager, open a terminal in your project directory and run the following commmand:
 ```
@@ -27,7 +27,7 @@ To get Tabulator via the NPM package manager, open a terminal in your project di
 npm install jquery.tabulator --save
 ```
 
-
+===
 ### Basic Tabulator Creation Example
 Below is a basic example of a functioning Tabulator setup.
 
@@ -71,7 +71,7 @@ $("#example-table").tabulator("setData", tabledata);
 ```
 
 **4.** **SMILE** - You are all setup and ready to go!
-
+===
 ###Live Demo
 A live demo of tabulator in action can be found [here](http://htmlpreview.github.io/?https://github.com/olifolkerd/tabulator/blob/master/examples.html).
 
