@@ -71,7 +71,9 @@ $("#example-table").tabulator("setData", tabledata);
 ```
 
 **4.** **SMILE** - You are all setup and ready to go!
+
 ===
+
 ###Live Demo
 A live demo of tabulator in action can be found [here](http://htmlpreview.github.io/?https://github.com/olifolkerd/tabulator/blob/master/examples.html).
 
