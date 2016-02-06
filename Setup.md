@@ -48,8 +48,8 @@ $("#example-table").tabulator({
 		{title:"Favourite Color", field:"col", sorter:"string", sortable:false},
 		{title:"Date Of Birth", field:"dob", sorter:"date", align:"center"},
 	],
-	rowClick:function(e, id, data, row){
-		alert("Row " + id + " Clicked!!!!"); //trigger an alert message when the row is clicked
+	rowClick:function(e, id, data, row){ //trigger an alert message when the row is clicked
+		alert("Row " + id + " Clicked!!!!"); 
 	},
 });
 ```
