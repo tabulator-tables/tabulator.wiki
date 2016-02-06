@@ -5,7 +5,7 @@ Include the library
 <script type="text/javascript" src="tabulator.js"></script>
 ```
 
-Create an element to hold the table
+Create a **div** element to hold the table
 ```html
 <div id="example-table"></div>
 ```
@@ -28,7 +28,7 @@ npm install jquery.tabulator --save
 ```
 
 
-### Basic Tabulator Definition Example
+### Basic Tabulator Creation Example
 Below is a basic example of a functioning Tabulator setup.
 
 **1.** Create your DOM element
