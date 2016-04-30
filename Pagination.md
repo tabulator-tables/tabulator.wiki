@@ -1,7 +1,5 @@
 Tabulator allows for pagination of table data, displaying only a section of data at a time, allowing for smaller tables without scroll bars.
 
-Enabling the pagination option will add a footer to the base of the table, will elements for selecting a page.
-
 **NOTE:** Changing the filter or sorting while pagination is enabled will revert the table back to the first page.
 
 ### Enabling Pagination
