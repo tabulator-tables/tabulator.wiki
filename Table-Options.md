@@ -32,8 +32,15 @@ addRowPos|string|"bottom"| The position in the table for new rows to be added, "
 Option | Data Type | Default Value | Description
 ---|---|---|---
 pagination|boolean|false|Enable Pagination
-paginationSize|integer|10|Set number of rows in each page
+paginationSize|integer|10|Set the number of rows in each page
 paginationElement|JQuery Element|(generated tabulator footer)|The element to contain the pagination selectors
+
+###Progressive Rendering
+Option | Data Type | Default Value | Description
+---|---|---|---
+progressiveRender|boolean|true|Enable progressive rendering
+progressiveRenderSize|integer|200|Set the number of rows to be rendered in each block
+progressiveRenderPeriod|integer|100|Set the time delay between reach block rendering
 
 ###Table Theming
 Tabulator allows you to set a number of global options that can help theme your table.
