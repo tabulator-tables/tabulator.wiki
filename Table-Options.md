@@ -28,6 +28,13 @@ Option | Data Type | Default Value | Description
 addRowPos|string|"bottom"| The position in the table for new rows to be added, "bottom" or "top"
 
 
+###Pagination
+Option | Data Type | Default Value | Description
+---|---|---|---
+pagination|boolean|false|Enable Pagination
+paginationSize|integer|10|Set number of rows in each page
+paginationElement|JQuery Element|(generated tabulator footer)|The element to contain the pagination selectors
+
 ###Table Theming
 Tabulator allows you to set a number of global options that can help theme your table.
 
@@ -48,6 +55,10 @@ rowBorderColor|string|#fff|A valid css color(rgb,hex,etc...) for the table row b
 rowTextColor|string|#333|A valid css color(rgb,hex,etc...) for the table row text
 rowHoverBackground|string|#bbb|A valid css color(rgb,hex,etc...) for the table row background when hovered over.
 editBoxColor|string|#1D68CD|A valid css color(rgb,hex,etc...) for border of a cell being edited.
+footerBackgroundColor|string|#e6e6e6|A valid css color(rgb,hex,etc...) for the footer cells
+footerTextColor|string|#555|A valid css color(rgb,hex,etc...) for the footer text
+footerBorderColor|string|#aaa|A valid css color(rgb,hex,etc...) for the footer buttons border
+footerSeperatorColor|string|#999|A valid css color(rgb,hex,etc...) for the footer row top border
 
 #####Sort Arrow Theming
 The ***sortArrows*** option contains two options
