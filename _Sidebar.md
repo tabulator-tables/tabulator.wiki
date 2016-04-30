@@ -18,6 +18,7 @@
 ####Table Setup
 [Layout](https://github.com/olifolkerd/tabulator/wiki/Table-Layout)  
 [Pagination](https://github.com/olifolkerd/tabulator/wiki/Pagination) 
+
 [Column Layout Manipulation](https://github.com/olifolkerd/tabulator/wiki/Column-Layout-Manipulation)  
 [Configuration Options](https://github.com/olifolkerd/tabulator/wiki/Table-Options)   
 [Callbacks](https://github.com/olifolkerd/tabulator/wiki/Callbacks)  
