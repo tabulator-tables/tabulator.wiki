@@ -24,7 +24,7 @@ $("#example-table").tabulator({
 	paginationSize:5, // this option can take any positive integer value (default = 10)
 });
 ```
-If no height option is specified the table will resize to fit the page size.
+If no height option is specified the table will resize to fit the number of rows on the page.
 
 ##### Auto-fit to Tabulator Height
 If you specify the ***height*** option, and don't define the ***paginationSize*** option the page size will be automatically set to fill the height of the table.
