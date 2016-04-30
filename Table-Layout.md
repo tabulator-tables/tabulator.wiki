@@ -55,7 +55,7 @@ Progressive rendering allow large data sets to be loaded into Tabulator without 
 
 Progressive rendering is enabled by default on Tabulator.
 
-It works by rendering blocks of rows progressively over time rather than all at once. on smaller tables this wont be noticeable at all but on tables with more than 200 rows it should significantly improve loading times.
+It works by rendering blocks of rows progressively over time rather than all at once. On smaller tables this wont be noticeable at all but on tables with more than 200 rows it should significantly improve loading times.
 
 By default data is progressively rendered to the table 200 rows at a time with a 100ms pause between rendering each block.
 
