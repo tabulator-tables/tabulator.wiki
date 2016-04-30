@@ -11,6 +11,7 @@ It is not dependant on any external css or images, simply include the library in
 Tabulator is packed with useful  features including:
 
 - [JSON, array or AJAX data loading](https://github.com/olifolkerd/tabulator/wiki/Set-Table-Data) 
+- [Pagination](https://github.com/olifolkerd/tabulator/wiki/Pagination)
 - [Column sorting](https://github.com/olifolkerd/tabulator/wiki/Sorting-Data)
 - [Editable cells](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)
 - [Adding/Deleting rows](https://github.com/olifolkerd/tabulator/wiki/Manipulating-Data)
