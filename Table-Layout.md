@@ -51,7 +51,9 @@ $(window).resize(function(){
 ```
 
 ###Progressive Rendering
-Progressive rendering allow large data sets to be loaded into Tabulator without blocking the UI. Progressive rendering is enabled by default on Tabulator.
+Progressive rendering allow large data sets to be loaded into Tabulator without blocking the UI. 
+
+Progressive rendering is enabled by default on Tabulator.
 
 It works by rendering blocks of rows progressively over time rather than all at once. on smaller tables this wont be noticeable at all but on tables with more than 200 rows it should significantly improve loading times.
 
