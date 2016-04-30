@@ -49,3 +49,25 @@ $(window).resize(function(){
 	$("#example-table").tabulator("redraw");
 });
 ```
+
+###Progressive Rendering
+Progressive rendering allow large data sets to be loaded into Tabulator without blocking the UI. Progressive rendering is enabled by default on Tabulator.
+
+It works by rendering blocks of rows progressively over time rather than all at once. on smaller tables this wont be noticeable at all but on tables with more than 200 rows it should significantly improve loading times.
+
+By default data is progressively rendered to the table 200 rows at a time with a 100ms pause between rendering each block.
+
+It is possible to configure the progressive rendering system using the ***progressiveRenderSize*** and ***progressiveRenderPeriod*** options.
+```js
+$("#example-table").tabulator({
+	progressiveRenderSize:500, //sets the number of rows to render per block (default = 200)
+	progressiveRenderPeriod:350, //sets the delay in milliseconds between rendering each block (default = 100)
+});
+```
+
+If you wish to disable progressive rendering on your table, set the ***progressiveRender*** option to ***false***.
+```js
+$("#example-table").tabulator({
+	progressiveRender:false, //disable progressive rendering
+});
+```
