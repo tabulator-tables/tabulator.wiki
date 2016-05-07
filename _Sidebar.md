@@ -1,4 +1,4 @@
-(http://olifolkerd.github.io/tabulator/images/tabulator.png)
+![Tabluator Image](http://olifolkerd.github.io/tabulator/images/tabulator.png)
 
 -####Setup
 -[Initial Setup](https://github.com/olifolkerd/tabulator/wiki/Setup)  
