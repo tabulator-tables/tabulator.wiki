@@ -1,13 +1,3 @@
-A number of events are fired as the Tabulator is loaded and rendered:
+![Tabluator Image](http://olifolkerd.github.io/tabulator/images/tabulator.png)
 
-Event | Description
----|---
-dataLoading|Data is being loaded (from string, array or AJAX source)
-dataLoadError|There is has been an error loading data from an AJAX source
-dataEdited|A function that edits data has completed (cell edit, add row, delete row)
-renderStarted|Table is has started to render
-renderComplete|Table is has finished being rendered
-sortStarted|Table has started sorting
-sortComplete|Table has finished sorting
-filterStarted|Table Filter has started
-filterComplete|Filter has been applied to table
+Information on this topic can now be found on our new site: [http://olifolkerd.github.io/tabulator/docs#events](http://olifolkerd.github.io/tabulator/docs#events)
