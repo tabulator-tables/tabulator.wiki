@@ -1,3 +1,3 @@
 ![Tabluator Image](http://olifolkerd.github.io/tabulator/images/tabulator.png)
 
-Information on this topic can now be found on our new site: [http://olifolkerd.github.io/tabulator/docs#addrow](http://olifolkerd.github.io/tabulator/docs#addrow)
+Information on this topic can now be found on our new site: [http://olifolkerd.github.io/tabulator/docs#manipulating-data](http://olifolkerd.github.io/tabulator/docs#manipulating-data)
