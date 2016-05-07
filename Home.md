@@ -1,3 +1,5 @@
 ![Tabluator Image](http://olifolkerd.github.io/tabulator/images/tabulator.png)
 
-Information on this topic can now be found on our new site: [http://olifolkerd.github.io/tabulator/docs#formatting](http://olifolkerd.github.io/tabulator/docs#formatting)
+An easy to use table generation JQuery UI Plugin
+
+Full documentation & demos can be found at: [http://olifolkerd.github.io/tabulator](http://olifolkerd.github.io/tabulator)
