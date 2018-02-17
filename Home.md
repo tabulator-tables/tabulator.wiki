@@ -2,4 +2,4 @@
 
 An easy to use table generation JQuery UI Plugin
 
-Full documentation & demos can be found at: [http://olifolkerd.github.io/tabulator](http://olifolkerd.github.io/tabulator)
+Full documentation & demos can be found at: [http://tabulator.info](http://tabulator.info)
